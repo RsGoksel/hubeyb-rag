@@ -1,0 +1,66 @@
+{
+  "id": "bPEbhcoyBzE",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 11.32,
+      "text": "Kur'an bir ayette dünya hayatı oyun ve eğlenceden ibarettir derken bir başka ayette ise gökleri ve yeri oyun olsun diye yaratmadık demekte ve bu durum din eleştirmeleri tarafından Kur'an'da bir çelişki olarak sunulur."
+    },
+    {
+      "start": 11.62,
+      "end": 13.78,
+      "text": "Peki gerçekten bu iki ayet arasında bir çelişki mi var?"
+    },
+    {
+      "start": 14.02,
+      "end": 16.96,
+      "text": "Tabi ki her zaman olduğu gibi yine herhangi bir çelişki yok."
+    },
+    {
+      "start": 17.34,
+      "end": 22.9,
+      "text": "Çünkü bu ayetlerin birisinde göklerin ve yerin yaratılış amacının oyun ve eğlence olmadığı vurgulanmakta,"
+    },
+    {
+      "start": 23.16,
+      "end": 29.22,
+      "text": "diğer ayette ise yaşanılan bu dünya hayatının yani yakın olan hayatın oyun ve eğlenceden ibaret olduğu vurgulanmaktadır."
+    },
+    {
+      "start": 29.22,
+      "end": 37.22,
+      "text": "Hatta Arapçalarına bakacak olursanız birisinde semavat vel art yani gökler ve yer oyun olsun diye yaratılmadı şeklinde bir ifade geçerken"
+    },
+    {
+      "start": 37.74,
+      "end": 40.9,
+      "text": "diğerinde ise gökler ve yer şeklinde bir ifade geçmemekte."
+    },
+    {
+      "start": 41.28,
+      "end": 45.9,
+      "text": "Direk hayatü dünya yani yakın olan hayat şeklinde bir ifade geçmekte."
+    },
+    {
+      "start": 46.28,
+      "end": 49.22,
+      "text": "Yani yaşanılan bu yakın hayatın oyun ve eğlenceden ibaret olduğu vurgulanmakta."
+    },
+    {
+      "start": 50.2,
+      "end": 54.22,
+      "text": "Özetlemek gerekirse gökler ve yer yani mekan oyun olsun diye yaratılmamıştır."
+    },
+    {
+      "start": 55.3,
+      "end": 58.68,
+      "text": "Ancak yaşanılan bu hayat oyun ve eğlenceden ibarettir."
+    },
+    {
+      "start": 58.68,
+      "end": 88.66,
+      "text": "Dolayısıyla herhangi bir çelişme..."
+    }
+  ]
+}

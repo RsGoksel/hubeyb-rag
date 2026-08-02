@@ -1,0 +1,91 @@
+{
+  "id": "RlqDSIxq5QI",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.6,
+      "text": "Bazı canlıların ölümsüz olması, Kur'an'ın her canlı ölümü tadacaktır ayetiyle çelişmez mi?"
+    },
+    {
+      "start": 4.7,
+      "end": 7.26,
+      "text": "Yanlış duymadınız. Gerçekten de bazı canlılar ölümsüz."
+    },
+    {
+      "start": 7.46,
+      "end": 9.64,
+      "text": "Mesela Turitopsis Torni adlı bir deniz anası türü."
+    },
+    {
+      "start": 10.0,
+      "end": 13.84,
+      "text": "Bu deniz anası yaşlandıkça enerji kullanarak kendini yeniden gençleştirebiliyor."
+    },
+    {
+      "start": 14.12,
+      "end": 18.3,
+      "text": "Yani fiziksel bir şiddete maruz kalmadığı sürece biyolojik olarak resmen ölümsüz oluyor."
+    },
+    {
+      "start": 18.62,
+      "end": 20.96,
+      "text": "Oldukça ilginç değil mi? Ama asıl sorun burada başlıyor."
+    },
+    {
+      "start": 21.18,
+      "end": 23.0,
+      "text": "Kur'an her canlı ölümü tadacaktır diyordu."
+    },
+    {
+      "start": 23.14,
+      "end": 26.34,
+      "text": "Peki bir canlının biyolojik olarak ölümsüz olması bu ayette çelişmez mi?"
+    },
+    {
+      "start": 26.64,
+      "end": 28.38,
+      "text": "Sürekli karşılaştığım sorulardan birisi bu."
+    },
+    {
+      "start": 28.38,
+      "end": 31.62,
+      "text": "Ancak bu sorunun cevabı sorudaki manipülasyonu anlamakta yatıyor."
+    },
+    {
+      "start": 31.88,
+      "end": 36.16,
+      "text": "Bu deniz anasını ölümsüz yapan şey yaşlandıkça enerji kullanarak tekrar gençliğe dönmesidir."
+    },
+    {
+      "start": 36.34,
+      "end": 39.58,
+      "text": "Ancak dikkat ederseniz bu canlının gençleşmek için enerjiye ihtiyacı var."
+    },
+    {
+      "start": 39.74,
+      "end": 42.74,
+      "text": "Peki evrendeki kullanılabilir enerji sonsuza kadar devam edecek mi?"
+    },
+    {
+      "start": 43.16,
+      "end": 43.82,
+      "text": "Tabii ki hayır."
+    },
+    {
+      "start": 44.1,
+      "end": 49.6,
+      "text": "Termodinamiğin ikinci yasası gereğince entropi arttıkça bir süre sonra evrende kullanılabilir enerji kalmayacak."
+    },
+    {
+      "start": 49.76,
+      "end": 52.74,
+      "text": "Kullanılabilir enerji kalmadığında yaşam tamamen son bulacak."
+    },
+    {
+      "start": 52.92,
+      "end": 56.7,
+      "text": "Bu deniz anası da enerji bulamadığı için gençleşemeyecek ve doğal olarak ölecek."
+    }
+  ]
+}

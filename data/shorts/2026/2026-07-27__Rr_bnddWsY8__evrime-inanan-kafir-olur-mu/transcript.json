@@ -1,0 +1,41 @@
+{
+  "id": "Rr_bnddWsY8",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 6.38,
+      "text": "Evrime inanan kafir olur diyorlar ama Kur'an'da geçmediği halde kadının erkeğin kaburga kemiğinden yaratıldığına inanıyorlar."
+    },
+    {
+      "start": 6.9,
+      "end": 9.5,
+      "text": "Adem'in heykel gibi suret verilerek yaratıldığına inanıyorlar."
+    },
+    {
+      "start": 9.98,
+      "end": 13.02,
+      "text": "Adem'in uzayda bir yerde yaratılıp dünyaya ışınlandığına inanıyorlar."
+    },
+    {
+      "start": 13.58,
+      "end": 16.44,
+      "text": "Adem'in çocuklarının enses yoluyla çoğaldığına inanıyorlar."
+    },
+    {
+      "start": 17.04,
+      "end": 18.6,
+      "text": "Ama evrime inanmıyorlar."
+    },
+    {
+      "start": 19.12,
+      "end": 21.8,
+      "text": "İnandıkları şeylerin çoğunun kökeni Kur'an değil, mitoloji."
+    },
+    {
+      "start": 21.8,
+      "end": 26.34,
+      "text": "Bu mitolojik yorumlara inananlar kafir olmuyor da bilimsel bir teoriye inananlar mı kafir oluyor?"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "5qHb-I-2Ilg",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.94,
+      "text": "Bir takım sözde tarihçiler, İslamiyet'in kılıçla yayılmış bir zorbalık dini olduğunu iddia ediyorlar."
+    },
+    {
+      "start": 5.1,
+      "end": 12.4,
+      "text": "Oysa ki gayri İslami kaynaklarda, yani Hıristiyan kaynaklarında bile İslamiyet kılıçla değil, gönül rızasıyla yayılmış olan bir dindir."
+    },
+    {
+      "start": 12.74,
+      "end": 14.76,
+      "text": "Gelin size bununla alakalı birkaç tane örnek göstereyim."
+    },
+    {
+      "start": 15.42,
+      "end": 20.4,
+      "text": "Zubnin Kroniğinde, yani 775 yılında tarihlenen bu metinde şöyle bir ifade geçiyor."
+    },
+    {
+      "start": 20.88,
+      "end": 26.9,
+      "text": "Hiçbir fiziksel şiddet ve işkence olmaksızın, bakın dikkat edin, fiziksel şiddet ve işkence olmaksızın,"
+    },
+    {
+      "start": 26.9,
+      "end": 31.4,
+      "text": "İnsanlar büyük şevk ve istekle din değiştirdiler yani Müslüman oldular."
+    },
+    {
+      "start": 31.84,
+      "end": 33.68,
+      "text": "Bakın bunu söyleyen kişi bir Hıristiyan yazar."
+    },
+    {
+      "start": 33.78,
+      "end": 34.84,
+      "text": "Zubdin kroniğinde geçiyor."
+    },
+    {
+      "start": 34.92,
+      "end": 36.12,
+      "text": "Bu İslami bir kaynak değil."
+    },
+    {
+      "start": 36.38,
+      "end": 38.94,
+      "text": "Bununla alakalı yine Zubdin kroniğinde şöyle bir ifade geçer."
+    },
+    {
+      "start": 39.32,
+      "end": 41.68,
+      "text": "Din değiştirenler sadece gençler değildi."
+    },
+    {
+      "start": 42.24,
+      "end": 49.24,
+      "text": "Birçok yaşlı da dahil olmak üzere yetişkin insanlar ve hepsinden kötüsü eski rahipler ve sayısız diyakozda Müslüman oldu."
+    },
+    {
+      "start": 49.36,
+      "end": 52.64,
+      "text": "Kısacası İslamiyet Kılıç'a yayıldığı iddiası tam bir palavradır."
+    }
+  ]
+}

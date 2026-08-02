@@ -1,0 +1,15 @@
+# Faz 1 — katalog + transkript
+yt-dlp>=2026.07.04
+faster-whisper>=1.2.1
+
+# Faz 2 — zenginleştirme (Groq LLM, HTTP ile; SDK gerekmiyor)
+requests>=2.31
+
+# Faz 3 — gömme + yeniden sıralama (henüz kurulmadı)
+# sentence-transformers>=3.0
+# FlagEmbedding>=1.3
+
+# Harici sistem bağımlılıkları (pip ile gelmez):
+#   ffmpeg  — ses dönüştürme
+#   deno    — yt-dlp'nin YouTube player JS'ini çalıştırması için
+#   CUDA'lı PyTorch — faster-whisper GPU için

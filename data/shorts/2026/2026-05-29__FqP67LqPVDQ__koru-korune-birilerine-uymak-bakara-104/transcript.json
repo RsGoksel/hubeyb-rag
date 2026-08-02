@@ -1,0 +1,31 @@
+{
+  "id": "FqP67LqPVDQ",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.68,
+      "text": "Çünkü koyun olmayın der."
+    },
+    {
+      "start": 2.02,
+      "end": 4.68,
+      "text": "Peygambere bile bizi koyun gibi güt demeyin diyor Allah."
+    },
+    {
+      "start": 4.96,
+      "end": 8.82,
+      "text": "Yani peygambere bile körü körüne uyamazsın, koyun olamazsın diyor Rabbimiz."
+    },
+    {
+      "start": 9.14,
+      "end": 13.12,
+      "text": "Bu adamlar ise bize, mezheplere, hocalara, alimlere uymak zorunludur diyorlar."
+    },
+    {
+      "start": 13.72,
+      "end": 17.94,
+      "text": "Koyun olmayın diyen Allah'a mı uyalım yoksa körü körüne bilene tabi olun diyen alimlere mi?"
+    }
+  ]
+}

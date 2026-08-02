@@ -1,0 +1,56 @@
+{
+  "id": "1A1ILwolf9U",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.02,
+      "end": 1.3,
+      "text": "Allah küfür eder mi?"
+    },
+    {
+      "start": 1.58,
+      "end": 6.3,
+      "text": "Geleneksel meallerin büyük bir çoğunluğuna göre Kalem suresinin 13. ayetinde Allah küfür etmekte."
+    },
+    {
+      "start": 6.82,
+      "end": 14.6,
+      "text": "Bu ayetin Arapçasında zenim şeklinde bir ifade geçer ve geleneksel mealler bu kelimenin soyu sopu belirli olmayan anlamında bir küfürü ifade ettiğini söylerler."
+    },
+    {
+      "start": 14.88,
+      "end": 17.18,
+      "text": "Oysa ki bu kelimenin sözlükteki asıl anlamı bu değildir."
+    },
+    {
+      "start": 17.52,
+      "end": 24.52,
+      "text": "Bu kelime en eski sözlüklerde ve en eski kaynaklarda bir kişinin kötülükle tanınması yani zalimliğiyle bilinmesi anlamında kullanılan bir kelimedir."
+    },
+    {
+      "start": 24.76,
+      "end": 26.24,
+      "text": "Gelen ayetin bağlamına birlikte bakalım."
+    },
+    {
+      "start": 26.24,
+      "end": 33.5,
+      "text": "Alem suresinin 8. ayetine itibaren Allah bir takım sıfatlardan bahseder ve bundan sonra zinim olan kimseye itaat etmeder."
+    },
+    {
+      "start": 33.88,
+      "end": 40.38,
+      "text": "Buradaki bahsedilen sıfatlara bakacak olursanız bunların hepsi insanların kendi iradeleriyle seçebilecek oldukları sıfatlardır."
+    },
+    {
+      "start": 40.7,
+      "end": 48.06,
+      "text": "Bir insan laf götürüp getirmemeyi tercih edebilir, iyiliği engellememeyi tercih edebilir ama soyunun sopunun belirli olup olmamasını tercih edemez."
+    },
+    {
+      "start": 48.06,
+      "end": 59.56,
+      "text": "Bağlamada insanın kendi eylemiyle yapabileceği veya yapmayacağı şeylerden bahsedildiği için buradaki zenim kelimesi kesinlikle küfür anlamında değil, kötülükle tanınmış olmak, zalimlikle damgalanmış olmak anlamında olması gerekmekte."
+    }
+  ]
+}

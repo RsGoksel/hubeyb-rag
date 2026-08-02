@@ -1,0 +1,106 @@
+{
+  "id": "fxgAhS6BTQo",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.74,
+      "text": "Hadislere güvenmiyorsan sözlere neden güveniyorsun diye sormuşlar."
+    },
+    {
+      "start": 2.92,
+      "end": 4.8,
+      "text": "Çünkü birisi haber, diğeri ise dil."
+    },
+    {
+      "start": 5.36,
+      "end": 7.92,
+      "text": "Bak, şunun adının telefon olması dildir."
+    },
+    {
+      "start": 8.18,
+      "end": 11.22,
+      "text": "Ama benim bu telefonu bin liraya aldığımı söylemem ise bir haberdir."
+    },
+    {
+      "start": 11.48,
+      "end": 12.66,
+      "text": "Verdiğim haber yalan olabilir."
+    },
+    {
+      "start": 12.94,
+      "end": 15.5,
+      "text": "Bu enflasyonda bin liraya sakız bile alamazsın diyebilirsin mesela."
+    },
+    {
+      "start": 15.96,
+      "end": 18.28,
+      "text": "Haber yalan olabilir ama dil yalan olamaz."
+    },
+    {
+      "start": 18.48,
+      "end": 20.5,
+      "text": "Yani Türkçe konuşan bin tane adamı buraya getir,"
+    },
+    {
+      "start": 20.68,
+      "end": 23.24,
+      "text": "hiçbirisi bunun adı telefon değil, kasedir diyemez mesela."
+    },
+    {
+      "start": 23.48,
+      "end": 24.68,
+      "text": "Çünkü bu dildir."
+    },
+    {
+      "start": 25.06,
+      "end": 26.86,
+      "text": "Değiştirilmesi o kadar da kolay değildir."
+    },
+    {
+      "start": 27.04,
+      "end": 28.32,
+      "text": "Hadisler ise birer haberdir."
+    },
+    {
+      "start": 28.32,
+      "end": 30.24,
+      "text": "Bu haberlerin yalan olma ihtimali vardır."
+    },
+    {
+      "start": 30.48,
+      "end": 33.08,
+      "text": "Kulaktan kulağa aktarılırken değiştirme ihtimali vardır."
+    },
+    {
+      "start": 33.32,
+      "end": 35.72,
+      "text": "Ama dilin bu denli değiştirme ihtimali falan yoktur."
+    },
+    {
+      "start": 35.9,
+      "end": 40.2,
+      "text": "Haliyle dile güvenebilirsin ama hadislere yani haberlere o kadar da güvenemezsin."
+    },
+    {
+      "start": 40.4,
+      "end": 42.62,
+      "text": "Özetle dil tarihin sözüdür."
+    },
+    {
+      "start": 43.0,
+      "end": 44.36,
+      "text": "Kur'an Allah'ın sözüdür."
+    },
+    {
+      "start": 44.78,
+      "end": 46.7,
+      "text": "Hadisler ise insanların aktarımıdır."
+    },
+    {
+      "start": 46.94,
+      "end": 51.64,
+      "text": "Bu yüzden dile güveniriz, Kur'an'a iman ederiz, hadisleri ise kritik ederiz."
+    }
+  ]
+}

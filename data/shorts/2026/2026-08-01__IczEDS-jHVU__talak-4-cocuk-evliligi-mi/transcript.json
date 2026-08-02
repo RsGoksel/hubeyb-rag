@@ -1,0 +1,81 @@
+{
+  "id": "IczEDS-jHVU",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.78,
+      "text": "Yüzyıllardır bu ayeti çocuk evliliğine dilli olarak kullanıyorlar."
+    },
+    {
+      "start": 3.08,
+      "end": 6.08,
+      "text": "Kullanmak için de bu ayeti hocalar bile bile tahrif ediyorlar."
+    },
+    {
+      "start": 6.34,
+      "end": 6.78,
+      "text": "Nasıl mı?"
+    },
+    {
+      "start": 6.92,
+      "end": 11.26,
+      "text": "Ayette boşanma sürecindeyken adet görmemiş kadınlar 3 ay beklesinler ifadesi geçer."
+    },
+    {
+      "start": 11.42,
+      "end": 16.72,
+      "text": "Buradaki adet görmemiş anlamda olan ifadeyi bilerek henüz adet görmemiş olarak çeviriyorlar."
+    },
+    {
+      "start": 16.92,
+      "end": 23.46,
+      "text": "Şimdi adet görmemiş deyince akla bir rahatsızlığı sebebiyle normal adeti geciken Amonereli veya Pikoslu kadınlar geliyor."
+    },
+    {
+      "start": 23.78,
+      "end": 27.98,
+      "text": "Ama özellikle henüz adet görmemiş deyince akla direkt çocuklar geliyor."
+    },
+    {
+      "start": 27.98,
+      "end": 31.42,
+      "text": "Bu yüzden bu ayeti bilerek bu adamlar henüz diye tefsir ediyorlar."
+    },
+    {
+      "start": 31.54,
+      "end": 36.18,
+      "text": "Oysa ki Arapçada henüz adet görmedi demek için lemma ifadesi kullanılır."
+    },
+    {
+      "start": 36.42,
+      "end": 40.68,
+      "text": "Ama açın bakın ayetin orijinali Arapçasına lemma değil lem ifadesi kullanılır."
+    },
+    {
+      "start": 40.98,
+      "end": 45.76,
+      "text": "Yani normal adet vakti geldiği halde adet görmedi veya adeti gecikti anlamına gelir."
+    },
+    {
+      "start": 46.0,
+      "end": 47.6,
+      "text": "Bu ayetten çocuk evliliği falan çıkmaz."
+    },
+    {
+      "start": 47.98,
+      "end": 52.88,
+      "text": "Önden çocuk evliliği vardır şeklinde bir kabulü olmayan bir insan bu ayetten çocuk evliliği çıkartamazdı."
+    },
+    {
+      "start": 53.06,
+      "end": 56.26,
+      "text": "Kur'an'da evlilik için aklen olgunluk ve rıza şartı vardır."
+    },
+    {
+      "start": 56.26,
+      "end": 59.68,
+      "text": "Çocuk aklen olgun mudur ve neyin rızasını verecek?"
+    }
+  ]
+}

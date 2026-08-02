@@ -1,0 +1,81 @@
+{
+  "id": "EpSlHX_g8x4",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.62,
+      "text": "Kur'an'a yönelik popüler bir tarihsel hata iddiasıdır."
+    },
+    {
+      "start": 2.74,
+      "end": 5.28,
+      "text": "Kur'an-ı Kerim iki farklı Meryem'i birbiriyle karıştırdı iddiası."
+    },
+    {
+      "start": 5.54,
+      "end": 7.96,
+      "text": "Bildiğiniz gibi iki tane Meryem vardır peygamberler tarihinde."
+    },
+    {
+      "start": 8.06,
+      "end": 11.66,
+      "text": "Birisi İsa'nın annesi olan Meryem, diğeri ise Musa ve Harun'un kız kardeşi olan Meryem."
+    },
+    {
+      "start": 11.9,
+      "end": 15.08,
+      "text": "Ancak bu iddiayı doğrudan Hıristiyanların kendi kaynakları dahi çürütüyor."
+    },
+    {
+      "start": 15.56,
+      "end": 19.12,
+      "text": "Peygamber Yeremye'ye atfedilen bir sözün içerisinde şöyle bir ifade geçer."
+    },
+    {
+      "start": 19.32,
+      "end": 22.16,
+      "text": "İzi sandığı kayanın arkasından hiç kimse çıkartamaz."
+    },
+    {
+      "start": 22.58,
+      "end": 26.12,
+      "text": "Ancak Meryem'in erkek kardeşi olan Rahip Harun çıkartabilir."
+    },
+    {
+      "start": 26.12,
+      "end": 29.78,
+      "text": "Mesela burada Meryem ile Harun arasında doğrudan bir tipolojik bağlantı kurulmuş."
+    },
+    {
+      "start": 30.04,
+      "end": 34.8,
+      "text": "Buna alakalı şöyle bir söz daha örnek verilebilir ki bu söz doğrudan süryani Hıristiyan Aziz Efreme aittir."
+    },
+    {
+      "start": 35.16,
+      "end": 37.74,
+      "text": "Harun'un asası serpildi ve kuru ağaç meyve verdi."
+    },
+    {
+      "start": 38.18,
+      "end": 42.34,
+      "text": "Sembolü bugün açıklamasını aldı ki o doğuran makile bir rahimdir."
+    },
+    {
+      "start": 42.5,
+      "end": 46.38,
+      "text": "Burada İsa'nın annesi olan Meryem doğrudan Harun'un asası olarak tarif ediliyor ki"
+    },
+    {
+      "start": 46.38,
+      "end": 51.62,
+      "text": "sadece Hıristiyanların kendi literatüründe bile Meryem ve Harun arasında bu tür tipolojik bağlar kurulması dahi"
+    },
+    {
+      "start": 51.62,
+      "end": 54.92,
+      "text": "Kur'an-ı Kerim'in bu tarihsel hata iddiasını çürütmek için yeter de artar bile."
+    }
+  ]
+}

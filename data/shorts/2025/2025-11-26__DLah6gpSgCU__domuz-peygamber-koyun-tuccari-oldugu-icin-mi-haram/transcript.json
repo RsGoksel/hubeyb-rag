@@ -1,0 +1,76 @@
+{
+  "id": "DLah6gpSgCU",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.3,
+      "text": "Domuz eti Muhammed peygamber koyun tüccarı olduğu için yasaklanan demiş bir ateist arkadaş."
+    },
+    {
+      "start": 4.44,
+      "end": 5.86,
+      "text": "Domuz eti Tevrat'ta da yasak."
+    },
+    {
+      "start": 6.04,
+      "end": 7.26,
+      "text": "Musa da mı koyun tüccarıydı?"
+    },
+    {
+      "start": 7.48,
+      "end": 11.34,
+      "text": "İsa'nın ilk dönemki takipçileri olan Ebiyonit Hıristiyanlar'da da domuz eti haramdı."
+    },
+    {
+      "start": 11.54,
+      "end": 13.3,
+      "text": "O Hıristiyanlar da mı koyun tüccarıydı?"
+    },
+    {
+      "start": 13.54,
+      "end": 17.14,
+      "text": "Daha da geriye gittiğimizde antik Mısır'da da domuz pis sayılan bir hayvandı."
+    },
+    {
+      "start": 17.42,
+      "end": 20.46,
+      "text": "Hatta domuza dokunan kişi pis sayıldığı için tapına bile giremiyordu."
+    },
+    {
+      "start": 20.92,
+      "end": 22.78,
+      "text": "Antik Mısırlılar da mı koyun tüccarıydı?"
+    },
+    {
+      "start": 23.22,
+      "end": 26.84,
+      "text": "Daha da geriye gittiğimizde Sümer mitolojisinde de domuz pis sayılan bir hayvandı."
+    },
+    {
+      "start": 27.08,
+      "end": 28.58,
+      "text": "Sümerler de mi koyun tüccarıydı?"
+    },
+    {
+      "start": 28.84,
+      "end": 29.92,
+      "text": "Hadi bunlara da geçtik."
+    },
+    {
+      "start": 30.12,
+      "end": 32.58,
+      "text": "Eski Türklerde de domuz pis ve nefret edilen bir hayvandı."
+    },
+    {
+      "start": 32.82,
+      "end": 34.5,
+      "text": "Eski Türkler de mi koyun tüccarıydı?"
+    },
+    {
+      "start": 34.7,
+      "end": 38.36,
+      "text": "Oğlum herkes koyun tüccarı olduğu için domuz yasaklandıysa bu domuzları kim satıyordu?"
+    }
+  ]
+}

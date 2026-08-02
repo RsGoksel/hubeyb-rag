@@ -1,0 +1,56 @@
+{
+  "id": "z7bNkF9jJZk",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.04,
+      "text": "61 gün kefaret orucu diye bir şey yoktur."
+    },
+    {
+      "start": 2.2,
+      "end": 6.8,
+      "text": "Kur'an'da eğer hasta veya yolcu olursanız tutmadığınız günler sayısınınca başka günlerde tutarsınız der."
+    },
+    {
+      "start": 7.04,
+      "end": 9.48,
+      "text": "Buna karşı itiraz olarak da orada mazeret var."
+    },
+    {
+      "start": 9.88,
+      "end": 13.58,
+      "text": "Mazeretsiz olarak bozarsak 61 gün kefareti vardır diyorlar."
+    },
+    {
+      "start": 13.98,
+      "end": 16.9,
+      "text": "Bunu diyerek de insanları oruç tutmaktan soğuttuklarının farkında bile değiller."
+    },
+    {
+      "start": 17.32,
+      "end": 22.42,
+      "text": "Adam bir gün oruç tutayım dese olur da bozarsam daha çok borçlu çıkarım korkusuyla orucu bu sefer de hiç tutmuyor."
+    },
+    {
+      "start": 22.78,
+      "end": 24.08,
+      "text": "Bunda vebalistin boynuzu oluyor."
+    },
+    {
+      "start": 24.18,
+      "end": 28.28,
+      "text": "Ayrıca Kur'an bize bir ilke olarak bir yanlışın karşılığı onun mislidir der."
+    },
+    {
+      "start": 28.28,
+      "end": 33.84,
+      "text": "Eğer bir gün oruç bozmanın cezası 61 gün oruç tutmak olsaydı bu durum Kur'an'ın ilkesiyle çeliştirdi."
+    },
+    {
+      "start": 34.02,
+      "end": 40.38,
+      "text": "Allah dininizi kolaylaştırdım derken bizim dini zorlaştırmak için elimizden geleni yapmamız sizce de Allah'a savaş açmak olmuyor mu?"
+    }
+  ]
+}

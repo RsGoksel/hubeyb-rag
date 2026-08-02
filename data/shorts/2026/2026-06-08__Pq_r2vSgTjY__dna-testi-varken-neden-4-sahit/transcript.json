@@ -1,0 +1,51 @@
+{
+  "id": "Pq_r2vSgTjY",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.94,
+      "text": "DNA testi varken neden 4 şahit?"
+    },
+    {
+      "start": 2.12,
+      "end": 5.6,
+      "text": "Çünkü Kur'an gizli zinaya değil, alini fuhuşla ceza verir."
+    },
+    {
+      "start": 5.86,
+      "end": 11.52,
+      "text": "İki kişi kendi arasına anlaşıp kimsenin görmediği yerde zina ettiyse Kur'an bu kişilere dünyada ceza kesmez."
+    },
+    {
+      "start": 11.84,
+      "end": 15.04,
+      "text": "Olay tamamen onlarla Allah arasındadır, hesabını ahirette verirler."
+    },
+    {
+      "start": 15.32,
+      "end": 23.44,
+      "text": "Fakat bu eylem en az 4 kişinin göreceği şekilde alenen yapılıyorsa bu artık bireysel bir günah değil, direkt topluma zarar veren bir ahlaksızlıktır."
+    },
+    {
+      "start": 23.44,
+      "end": 30.96,
+      "text": "İşte bu yüzden 4 şahit çıkmadığı sürece masada kapı gibi DNA testi bile olsa Kur'an'a göre zinaya dünyada ceza verilmez."
+    },
+    {
+      "start": 31.22,
+      "end": 33.06,
+      "text": "Özetle Kur'an'ın felsefesini et."
+    },
+    {
+      "start": 33.32,
+      "end": 39.02,
+      "text": "Günah bireyselse seninle Allah arasındadır ama suç topluma taşıyorsa Kur'an caydırıcı cezayı keser."
+    },
+    {
+      "start": 39.28,
+      "end": 43.02,
+      "text": "Bu yüzden de zinaya DNA testi bile olsa Kur'an 4 şahit ister."
+    }
+  ]
+}

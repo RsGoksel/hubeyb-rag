@@ -1,0 +1,56 @@
+{
+  "id": "AwP69UeNxEU",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.92,
+      "text": "Kur'an'da bilimsel bir hata olarak sunulan bir ayet var. Zariyat suresinin 49. ayeti."
+    },
+    {
+      "start": 4.22,
+      "end": 10.1,
+      "text": "Bu ayeti, canlı her şeyden iki çift yarattık şeklinde bir meal verildiği için bu ayette bilimsel bir hata olduğu iddia ediliyor."
+    },
+    {
+      "start": 10.36,
+      "end": 12.32,
+      "text": "Çünkü var olan her canlının çifti yoktur."
+    },
+    {
+      "start": 12.74,
+      "end": 14.76,
+      "text": "Oysa ki bu ayette canlı kelimesi falan geçmez."
+    },
+    {
+      "start": 15.0,
+      "end": 20.3,
+      "text": "Bu ayette her şeyden iki zevç yarattık denilir ve zevç kelimesi Arapçada bir şeyin zıttı anlamına gelir."
+    },
+    {
+      "start": 20.76,
+      "end": 26.86,
+      "text": "Yani bu ayet aslında evrende var olan her şeyin bir zıttıyla var olduğunu belirtmekte ve bu ifadede bilimsel bir problem yoktur."
+    },
+    {
+      "start": 26.86,
+      "end": 30.9,
+      "text": "Fizikçi Stephen Hawking zamanın daha kısa tarihi isimli kitabında şunu söylemekte."
+    },
+    {
+      "start": 31.34,
+      "end": 34.98,
+      "text": "Var olan her parçacığın bir antisi yani bir karşılık parçacığı vardır."
+    },
+    {
+      "start": 35.38,
+      "end": 38.82,
+      "text": "Hatta karşılık dünyalar ve karşılık insanlar dahi var olabilir der."
+    },
+    {
+      "start": 39.28,
+      "end": 46.18,
+      "text": "Dolayısıyla bu evrende var olan her şeyin bir anti modeli, bir zıttı yani bir karşılık parçacığı olduğu için bu ayette bilimsel bir hata yoktur."
+    }
+  ]
+}

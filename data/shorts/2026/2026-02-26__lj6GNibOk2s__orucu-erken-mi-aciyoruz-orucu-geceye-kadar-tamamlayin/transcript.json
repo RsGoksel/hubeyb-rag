@@ -1,0 +1,61 @@
+{
+  "id": "lj6GNibOk2s",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.38,
+      "text": "Orucu erken açıyoruz, aslında Kur'an'a göre yatsıya kadar tutmamız gerekir diyor bazı arkadaşlar."
+    },
+    {
+      "start": 4.7,
+      "end": 8.86,
+      "text": "Bunu da Kur'an'daki orucu geceye kadar tamamlayın ifadesindeki gece kelimesine dayandırıyorlar."
+    },
+    {
+      "start": 9.18,
+      "end": 10.26,
+      "text": "Ama bu tamamen yanlış."
+    },
+    {
+      "start": 10.64,
+      "end": 15.6,
+      "text": "Kur'an'daki gece yani Arapça olarak ayetteki leil kelimesi güneşin olmadığı zaman anlamında kullanılır."
+    },
+    {
+      "start": 15.88,
+      "end": 19.6,
+      "text": "Yani güneş battığı anda, akşam olduğu anda Kur'an'a göre gece başlar."
+    },
+    {
+      "start": 19.98,
+      "end": 24.06,
+      "text": "Haliyle orucu geceye kadar tamamlayın ayetindeki gece vakti akşamla birlikte başlar."
+    },
+    {
+      "start": 24.32,
+      "end": 25.4,
+      "text": "Yatsı ile birlikte başlamaz."
+    },
+    {
+      "start": 25.4,
+      "end": 33.48,
+      "text": "Türkçe'de gece kelimesini akşamdan sonra havanın zifiri karanlık olduğu vakit yani yatsı vakti anlamında kullandığımız için bu ayetteki gece kelimesini yanlış anlayabiliyoruz."
+    },
+    {
+      "start": 33.78,
+      "end": 37.6,
+      "text": "Oysa ki ayette gece derken kasıt güneşin battığı an yani akşam vaktidir."
+    },
+    {
+      "start": 37.86,
+      "end": 40.36,
+      "text": "Kısacası orucu normal akşam saatini açalım arkadaşlar."
+    },
+    {
+      "start": 40.72,
+      "end": 43.48,
+      "text": "Rabbim oruçlarımızı kabul etsin. Şu anda da İstanbul için iptal vakti."
+    }
+  ]
+}

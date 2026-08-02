@@ -1,0 +1,96 @@
+{
+  "id": "4p0Ts2Aages",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.6,
+      "text": "Kur'an'da tarihsel bir hata olarak sunulan bir ayet var."
+    },
+    {
+      "start": 2.7,
+      "end": 4.12,
+      "text": "Araf suresinin 80. ayeti."
+    },
+    {
+      "start": 4.34,
+      "end": 6.72,
+      "text": "Bu ayete verilen genel mealler aşağı yukarı şu şekilde."
+    },
+    {
+      "start": 7.14,
+      "end": 8.18,
+      "text": "Lut kavmine dedi ki,"
+    },
+    {
+      "start": 8.34,
+      "end": 11.28,
+      "text": "alemlerden sizden önce hiç kimsenin yapmamış olduğu,"
+    },
+    {
+      "start": 11.72,
+      "end": 14.12,
+      "text": "o çirkin işi, yani eşcinselliği mi yapıyorsunuz?"
+    },
+    {
+      "start": 14.28,
+      "end": 16.22,
+      "text": "Oysa ki Lut kavminden önce eşcinsellik vardır."
+    },
+    {
+      "start": 16.52,
+      "end": 18.2,
+      "text": "Bu ayette bir meal hatası vardır."
+    },
+    {
+      "start": 18.64,
+      "end": 23.64,
+      "text": "Ayette, sizden önce hiç kimse yapmadı anlamı verilen ifade Arapça'da sebeka ifadesidir."
+    },
+    {
+      "start": 23.9,
+      "end": 29.08,
+      "text": "E sebeka kelimesi hem Kur'an'da hem de sözlüklerde bir şeyde öne geçmek anlamında kullanılır."
+    },
+    {
+      "start": 29.08,
+      "end": 32.62,
+      "text": "Ebu Bekir'in faziletiyle alakalı olan bir hadiste şöyle bir ifade geçer."
+    },
+    {
+      "start": 32.74,
+      "end": 37.02,
+      "text": "Ebu Bekir, namazının veya orucunun çokluğuyla sizin önünüze geçmedi."
+    },
+    {
+      "start": 37.22,
+      "end": 40.52,
+      "text": "Burada yine önünüze geçmedi anlamında sebega kelimesi kullanılmıştır."
+    },
+    {
+      "start": 40.78,
+      "end": 42.94,
+      "text": "Dolayısıyla bu ayetin olması gereken çevirisi şudur."
+    },
+    {
+      "start": 43.16,
+      "end": 48.8,
+      "text": "Lut kavmine dedi ki, alemlerden kimsenin sizin kadar aşırıya götürmeyi başaramadığı bu çirkin işimi yapıyorsunuz."
+    },
+    {
+      "start": 49.12,
+      "end": 52.8,
+      "text": "Dolayısıyla bu ayette aslında Lut kavminden önce eşcinselliğin var olmadığı değil,"
+    },
+    {
+      "start": 53.06,
+      "end": 56.42,
+      "text": "hiç kimsenin Lut kavmi kadar bu işi aşırıya götüremediği vurgulanmaktadır."
+    },
+    {
+      "start": 56.62,
+      "end": 58.6,
+      "text": "Dolayısıyla bu ayette tarihsel bir hata yoktur."
+    }
+  ]
+}

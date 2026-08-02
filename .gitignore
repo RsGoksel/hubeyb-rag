@@ -1,0 +1,27 @@
+# Sırlar — asla commit edilmez
+.env
+.env.local
+cookies.txt
+grok_api.txt
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Next.js (Faz 4)
+node_modules/
+.next/
+out/
+
+# Geçici ses dosyaları (transkripsiyon sonrası silinir, yine de güvence)
+*.wav
+*.m4a
+*.webm
+*.mp4
+
+# Araç artıkları ve ekran görüntüleri
+.playwright-mcp/
+*.png

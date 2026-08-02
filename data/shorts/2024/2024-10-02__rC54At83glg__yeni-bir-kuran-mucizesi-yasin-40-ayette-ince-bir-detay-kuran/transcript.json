@@ -1,0 +1,61 @@
+{
+  "id": "rC54At83glg",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.2,
+      "text": "Kur'an'ın insan ürünü olmadığını tek bir şeyle ispat etmem gerekseydi o da şu ayetteki bilimsel mucize olurdu."
+    },
+    {
+      "start": 5.34,
+      "end": 9.54,
+      "text": "Yasin suresi 40. ayette güneşin aya dereke etmesi beklenemez deniliyor."
+    },
+    {
+      "start": 9.84,
+      "end": 14.24,
+      "text": "Buradaki dereke kelimesi genellikle güneşin ayı yakalaması beklenemez şeklinde çevriliyor."
+    },
+    {
+      "start": 14.54,
+      "end": 20.08,
+      "text": "Ancak dereke kelimesi eski sözlüklerde bu anlamda değil yukarıdan aşağıya doğru inmek anlamında kullanılıyor."
+    },
+    {
+      "start": 20.42,
+      "end": 23.52,
+      "text": "Peki bu neden önemli? Yani mucize olan taraf neresi?"
+    },
+    {
+      "start": 23.52,
+      "end": 30.48,
+      "text": "1400 yıl önce çölde yaşayan biri için ay ve güneş gökte aynı yörüngede hareket eden ve birbirlerini kovalayan iki cisim gibi görünüyordu."
+    },
+    {
+      "start": 30.76,
+      "end": 31.94,
+      "text": "Ama gerçekte öyle değildi."
+    },
+    {
+      "start": 32.06,
+      "end": 33.8,
+      "text": "Güneş aydan çok daha uzaktaydı."
+    },
+    {
+      "start": 33.98,
+      "end": 43.62,
+      "text": "Ve Kur'an bu gözlem yanılgısına düşmeden güneşin aydan daha uzak olduğunu, güneş ve ayın aynı yörüngede olmadığını, güneşin aya doğru inmesi beklenemez ifadesiyle açıkça belirtiyordu."
+    },
+    {
+      "start": 43.76,
+      "end": 48.4,
+      "text": "Çünkü gerçekten de dünya merkez alınarak bakıldığında güneş aydan çok daha uzaktadır."
+    },
+    {
+      "start": 48.64,
+      "end": 53.22,
+      "text": "Sıradan bir gözlemci de 1400 yıl önceki şartlarda bu ince detayı asla fark edemezdi."
+    }
+  ]
+}

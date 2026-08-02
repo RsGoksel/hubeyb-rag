@@ -1,0 +1,86 @@
+{
+  "id": "YS5pcoMOtYg",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.42,
+      "text": "Allah kafasına göre insanları yoldan çıkarıyorsa benim ne suçum var diye sormuş bir arkadaş."
+    },
+    {
+      "start": 4.6,
+      "end": 7.86,
+      "text": "Kur'an'da Allah'ın kafasına göre dilediğini yoldan çıkarttığı falan geçmez."
+    },
+    {
+      "start": 8.2,
+      "end": 11.34,
+      "text": "Aksine Allah sadece haddi aşanları saptırır der."
+    },
+    {
+      "start": 11.46,
+      "end": 12.4,
+      "text": "Bakara 26'da."
+    },
+    {
+      "start": 12.76,
+      "end": 14.12,
+      "text": "Kafirleri saptırır der."
+    },
+    {
+      "start": 14.28,
+      "end": 15.2,
+      "text": "Mü'min 74'te."
+    },
+    {
+      "start": 15.56,
+      "end": 17.08,
+      "text": "İsraf edenleri saptırır der."
+    },
+    {
+      "start": 17.24,
+      "end": 18.06,
+      "text": "Mü'min 34'te."
+    },
+    {
+      "start": 18.46,
+      "end": 19.84,
+      "text": "Zalimleri saptırır der."
+    },
+    {
+      "start": 20.08,
+      "end": 21.08,
+      "text": "İbrahim 27'de."
+    },
+    {
+      "start": 21.5,
+      "end": 24.56,
+      "text": "Onlar saptığı için Allah onların kalplerini saptırdı der."
+    },
+    {
+      "start": 24.8,
+      "end": 25.38,
+      "text": "Saf 5'te."
+    },
+    {
+      "start": 25.82,
+      "end": 28.64,
+      "text": "Samimi bir şekilde kendisine yönelene de yol gösteriyor der."
+    },
+    {
+      "start": 28.74,
+      "end": 29.4,
+      "text": "Rat 27'de."
+    },
+    {
+      "start": 29.4,
+      "end": 33.38,
+      "text": "Yani Allah insanın davranışına göre saptırıyor veya yol gösteriyor."
+    },
+    {
+      "start": 33.64,
+      "end": 35.06,
+      "text": "Kafasına göre yoldan çıkartmıyor."
+    }
+  ]
+}

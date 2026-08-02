@@ -1,0 +1,36 @@
+{
+  "id": "JjjB6qC0oLQ",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.14,
+      "end": 10.54,
+      "text": "Kur'an bir ayetinde peygamberler arasında ayrım yapmayı zenirirken bir başka ayette ise peygamberlerin bazılarını bazılarının üstün kıldık demekte ve bu durum ateistler tarafından Kur'an'da bir çelişki olarak sunulmaktadır."
+    },
+    {
+      "start": 10.9,
+      "end": 18.9,
+      "text": "Her ne kadar bu hikaye çelişki olarak sunuluyor olsa da bu ayetlerin birisinde Allah bizzat kendisi konuşarak peygamberlerin bazılarını bazılarının üstün kıldık demekte,"
+    },
+    {
+      "start": 19.24,
+      "end": 24.2,
+      "text": "diğer ayetlerde ise müminler ve resul böyle derler şeklinde bir aktarım yapmaktadır."
+    },
+    {
+      "start": 24.2,
+      "end": 36.04,
+      "text": "Yani kısacası ayetlerin birisinde Allah peygamberlerin bazılarını bazılarından üstün kıldığından bahsederken diğer ayetlerde ise müminlerin böyle söylediğinden yani peygamberler arasında ayrım yapmayız dediğinden bahsetmektedir."
+    },
+    {
+      "start": 36.58,
+      "end": 43.86,
+      "text": "Özetlemek gerekirse Allah peygamberlerin bazılarını bazılarından üstün kılmıştır ama müminlere düşen şey aralarında ayrım yapmayız demektir."
+    },
+    {
+      "start": 44.04,
+      "end": 46.22,
+      "text": "Dolayısıyla bu iki ayet arasında herhangi bir çelişki yoktur."
+    }
+  ]
+}

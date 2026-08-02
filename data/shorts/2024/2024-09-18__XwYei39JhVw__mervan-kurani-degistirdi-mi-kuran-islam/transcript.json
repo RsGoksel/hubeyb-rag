@@ -1,0 +1,71 @@
+{
+  "id": "XwYei39JhVw",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.04,
+      "end": 2.0,
+      "text": "Mervan bin Hakem Kur'an'ı değiştirdi mi?"
+    },
+    {
+      "start": 2.3,
+      "end": 5.46,
+      "text": "Emevi halifesi Mervan'ın zamanında tüm Kur'an'ları yaktığı ve"
+    },
+    {
+      "start": 5.46,
+      "end": 8.72,
+      "text": "Kur'an'ı Emevi ile işine gelecek şekilde sıfırdan yazdığı iddia ediliyor."
+    },
+    {
+      "start": 8.86,
+      "end": 9.74,
+      "text": "Peki bu iddia doğru mu?"
+    },
+    {
+      "start": 9.92,
+      "end": 12.26,
+      "text": "Bu iddia tabi ki tamamen yanlış ve kaynaksız."
+    },
+    {
+      "start": 12.5,
+      "end": 16.26,
+      "text": "Verilen bilgilerden sadece yanlış okumaları engellemek amacıyla"
+    },
+    {
+      "start": 16.26,
+      "end": 20.0,
+      "text": "Mervan'ın musafları yaktırdığı iddiasının bir kaynağı var, o bile şüpheli bir kaynak."
+    },
+    {
+      "start": 20.26,
+      "end": 24.38,
+      "text": "Şimdi her şeyden önce Kur'an'ın peygamber döneminden itibaren yazıya geçirilmesi ve"
+    },
+    {
+      "start": 24.38,
+      "end": 28.78,
+      "text": "çok yaygın bir metin olması onun değiştirilmesini neredeyse imkansız hale getiriyor."
+    },
+    {
+      "start": 28.78,
+      "end": 35.52,
+      "text": "Ama yine de herhangi bir delil olmamasına rağmen Mervan'ın veya bir başkasının Kur'an'ı değiştirdiğini düşünenlere birkaç şey soralım."
+    },
+    {
+      "start": 35.76,
+      "end": 44.74,
+      "text": "Eğer Mervan Kur'an'ı sıfırdan Emevilerin içine gelecek şekilde yazdıysa Mervan'ın bağlı olduğu Emevileri deviren Abbasiler neden Mervan'ın uydurduğu bu Kur'an'ı baz almaya devam ettiler?"
+    },
+    {
+      "start": 45.02,
+      "end": 52.74,
+      "text": "Bugün elimizde eleşçe farkları olan Kur'an musafları bile mevcutken neden birinde haram olan diğerinde helal olan böyle çelişkiler içerecek tarzda farklı Kur'an musafları yok?"
+    },
+    {
+      "start": 53.08,
+      "end": 55.6,
+      "text": "Değiştiğini iddia edenlerin bunlara vereceği hiçbir cevap yok."
+    }
+  ]
+}

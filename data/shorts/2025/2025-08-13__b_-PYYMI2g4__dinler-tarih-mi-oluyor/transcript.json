@@ -1,0 +1,76 @@
+{
+  "id": "b_-PYYMI2g4",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.78,
+      "text": "Onların mitolojisi bize nasıl görünüyorsa, 3000 sene sonraki insanlara da bugünkü dinler öyle görünmeye başlayacak."
+    },
+    {
+      "start": 5.86,
+      "end": 13.86,
+      "text": "Ulan saçma sapan şeylerden yine de insanlığın bu kadar cahil kalacağını ve şu anki dinlerin de çok uzun ömürlü olacağını düşünmüyorum."
+    },
+    {
+      "start": 14.24,
+      "end": 18.4,
+      "text": "Pew'ün şu an mevcut raporları 3000 sene sonra kimsenin dinlere inanmayacağı fikrini yanlışlıyor."
+    },
+    {
+      "start": 18.52,
+      "end": 26.34,
+      "text": "Pew araştırmalarına göre dünya geneline dindar oranı 2010 yılında yaklaşık 6 milyar civarındayken 2020 yılında bu oran yaklaşık 7 milyara yaklaştı."
+    },
+    {
+      "start": 26.34,
+      "end": 29.9,
+      "text": "Eğer bu düşünce doğru olsaydı dindar nüfusta azalışın olması gerekirdi."
+    },
+    {
+      "start": 30.0,
+      "end": 34.62,
+      "text": "Ki daha da önemli olan şey şu, din düşündüğünüz kadar kolay tarihe karışacak bir şey değildir arkadaşlar."
+    },
+    {
+      "start": 34.92,
+      "end": 40.48,
+      "text": "Çünkü din insanlara aidiyet duygusu, hayata bir anlam ve yaptığımız her şey bir motivasyon sağlayan en temel kaynak."
+    },
+    {
+      "start": 40.64,
+      "end": 45.86,
+      "text": "Bu durumda insan doğası gereği zaten bir inanca muhtaç olduğu için dinlerin tarih olması o kadar da kolay bir şey değil."
+    },
+    {
+      "start": 46.06,
+      "end": 51.32,
+      "text": "Maksimum olacak şey şudur, eskiden din adına anlatılan mitolojik olayları insanlar olduğu gibi kabul ediyorlardı."
+    },
+    {
+      "start": 51.5,
+      "end": 55.12,
+      "text": "Ama ilerleyen zamanlarda insanlar bu hikayeleri sembolik olarak okumaya başladılar."
+    },
+    {
+      "start": 55.28,
+      "end": 57.88,
+      "text": "İleride de maksimum buna benzer bir şey olur semavi dinlerle ilgili."
+    },
+    {
+      "start": 57.88,
+      "end": 65.34,
+      "text": "Yani yine bu dinlere insanlar inanır ama dinlerde anlatılan pek çok öykü sembolik olarak yorumlar ve yine bu dine göre yaşamaya devam ederler."
+    },
+    {
+      "start": 65.58,
+      "end": 70.06,
+      "text": "Kısacası birkaç yüz bin yıl sonra dinlerin tarih olacağı iddiası kuru kuruya bir tahminden ötesi değil."
+    },
+    {
+      "start": 70.26,
+      "end": 72.74,
+      "text": "Tarihin de bizzat kendisi bu iddiayı defalarca yalanladı zaten."
+    }
+  ]
+}

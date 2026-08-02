@@ -1,0 +1,296 @@
+{
+  "id": "bj2SCfLfUBo",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.96,
+      "text": "Bakın dümdüz söylüyorum. Farklı fikirlere kapalı bir insanım diyorsan beni takipten çık git kardeşim."
+    },
+    {
+      "start": 5.2,
+      "end": 9.3,
+      "text": "Ben senin gibi inanmıyorum. Ben geleneksel İslam anlayışındaki gibi bir İslamı savunmuyorum."
+    },
+    {
+      "start": 9.46,
+      "end": 12.12,
+      "text": "Ben Kur'an merkezi düşünen bir Müslümanım. Arapçam var."
+    },
+    {
+      "start": 12.36,
+      "end": 14.72,
+      "text": "2020 yılında Kur'an'ı sıfırdan meal ettim."
+    },
+    {
+      "start": 14.92,
+      "end": 18.6,
+      "text": "Dinler tarihi hakkında, mitolojiler hakkında o kadar çok okuma ve araştırma yaptım."
+    },
+    {
+      "start": 18.74,
+      "end": 20.5,
+      "text": "Felsefi konularda sorgulamalar yaptım."
+    },
+    {
+      "start": 20.56,
+      "end": 25.1,
+      "text": "İslam içi konularda ve İslam dışı konularda, diğer dinler bağlamında pek çok okuma ve sorgulama yaptım."
+    },
+    {
+      "start": 25.24,
+      "end": 29.76,
+      "text": "Ben bu kadar araştırma neticesinde bugün farklı bir İslam anlayışını savunan bir Müslümanım."
+    },
+    {
+      "start": 29.76,
+      "end": 36.56,
+      "text": "Senin savunmuş olduğun İslam inancını, senin hocanın, aliminin, mezhebinin anlatmış olduğu İslam anlayışını ben savunmuyorum kardeşim."
+    },
+    {
+      "start": 36.78,
+      "end": 38.22,
+      "text": "Savunmakta zorunda değilim."
+    },
+    {
+      "start": 38.4,
+      "end": 41.32,
+      "text": "Ki çoğunuz zaten neye inandığınızı bilmiyorsunuz kardeşim."
+    },
+    {
+      "start": 41.66,
+      "end": 42.34,
+      "text": "Bilmiyorsunuz."
+    },
+    {
+      "start": 42.46,
+      "end": 46.94,
+      "text": "Sorsak elhamdülillah sünniyim, hanefiyim, şafiyim, hamberiyim, malikiyim falan diyorsunuz."
+    },
+    {
+      "start": 47.18,
+      "end": 50.12,
+      "text": "İnandığın mezhepte çocuk evliliğine cevaz veren alimler var."
+    },
+    {
+      "start": 50.32,
+      "end": 51.0,
+      "text": "Ne yazık ki var."
+    },
+    {
+      "start": 51.42,
+      "end": 55.48,
+      "text": "İnanmış olduğun mezhepte namaz kılmayanların dövülmesi, öldürülmesi gibi fetvalar var."
+    },
+    {
+      "start": 55.74,
+      "end": 56.54,
+      "text": "Bunları bilmiyorsun."
+    },
+    {
+      "start": 57.02,
+      "end": 57.6,
+      "text": "Kölelik var."
+    },
+    {
+      "start": 57.8,
+      "end": 59.48,
+      "text": "Kölelik ve cariyle ilgili fıkıh var."
+    },
+    {
+      "start": 59.48,
+      "end": 64.6,
+      "text": "Bunları biliyor musun? Bilmiyorsun. Bilmeden bunu savunuyorsun. Bilmeden bana saldırıyorsun."
+    },
+    {
+      "start": 65.06,
+      "end": 68.42,
+      "text": "Ben senin anlatmış olduğun İslam anlayışını savunmak zorunda değilim kardeşim."
+    },
+    {
+      "start": 68.64,
+      "end": 71.28,
+      "text": "Bir problem görmüşüm ki ben bunları zaten savunmuyorum."
+    },
+    {
+      "start": 71.52,
+      "end": 72.66,
+      "text": "O yüzden tekrardan söylüyorum."
+    },
+    {
+      "start": 72.86,
+      "end": 77.56,
+      "text": "Farklı fikirlere kapalıysan, ben hocamdan, mezhebimden, alimimden öğrenmiş olduğumun dışında"
+    },
+    {
+      "start": 77.56,
+      "end": 83.2,
+      "text": "bir şey duyarsam saldırırım, linç ederim, hedef gösteririm, düşmanlık yaparım diyorsan"
+    },
+    {
+      "start": 83.2,
+      "end": 85.94,
+      "text": "beni takipten çık git kardeşim ben bıktım."
+    },
+    {
+      "start": 85.94,
+      "end": 88.92,
+      "text": "Şu andan itibaren de en uç fikirlerimi söylüyorum."
+    },
+    {
+      "start": 89.08,
+      "end": 91.24,
+      "text": "Beğenmeyen varsa takipten çıksın gitsin kardeşim."
+    },
+    {
+      "start": 91.56,
+      "end": 93.74,
+      "text": "Ama dersen ki ben farklı şeylere açığım kardeşim."
+    },
+    {
+      "start": 93.92,
+      "end": 99.0,
+      "text": "Duymak, öğrenmek istiyorum veya seninle ortak olduğum konularda seni desteklemek istiyorum diyorsan"
+    },
+    {
+      "start": 99.0,
+      "end": 100.5,
+      "text": "beni o zaman takip et kardeşim."
+    },
+    {
+      "start": 100.88,
+      "end": 101.98,
+      "text": "Diğer türlü çık, git."
+    },
+    {
+      "start": 102.24,
+      "end": 104.94,
+      "text": "Ben zaten bu hesapla çoğunlukla İslam'ı savunan şeyler paylaşıyorum."
+    },
+    {
+      "start": 105.08,
+      "end": 106.44,
+      "text": "Ateizme, deizme cevap veriyorum."
+    },
+    {
+      "start": 106.72,
+      "end": 110.4,
+      "text": "Bugün milleti dinden soğutan şeylerin, bazı hoca kılıklı insanların,"
+    },
+    {
+      "start": 110.64,
+      "end": 113.82,
+      "text": "milleti dinden soğutan şeylerin, kölelik, carilik, çocuk evliliği gibi şeylerin"
+    },
+    {
+      "start": 113.82,
+      "end": 115.78,
+      "text": "İslam'da var olmadığını anlatmaya çalışıyorum."
+    },
+    {
+      "start": 115.94,
+      "end": 118.36,
+      "text": "Ve ben bunları yaparak İslam'a aslında hizmet ediyorum."
+    },
+    {
+      "start": 118.66,
+      "end": 121.78,
+      "text": "Eğer sen bunlardan faydalanmak istiyorsan takipte kal kardeşim."
+    },
+    {
+      "start": 122.1,
+      "end": 127.4,
+      "text": "Ama onun dışında farklı bir şey gördüğün anda saldıracaksan takipten çık git kardeşim."
+    },
+    {
+      "start": 127.84,
+      "end": 130.52,
+      "text": "En uç fikirlerimi bundan sonra tekrar tekrar paylaşmaya devam edeceğim."
+    },
+    {
+      "start": 130.98,
+      "end": 135.06,
+      "text": "Rahatsız olanlar takipten çıkana kadar en uç radikal fikirlere savunmaya devam edeceğim."
+    },
+    {
+      "start": 135.58,
+      "end": 136.74,
+      "text": "Bunu da buradan baştan belirteyim."
+    },
+    {
+      "start": 137.02,
+      "end": 139.04,
+      "text": "Farklı fikirlere açık olan insanlar bana yeterli."
+    },
+    {
+      "start": 139.18,
+      "end": 142.28,
+      "text": "Yeni şeyleri duymak isteyen insanlar, bir beyin fırtınası yapalım diyen insanlar,"
+    },
+    {
+      "start": 142.64,
+      "end": 144.92,
+      "text": "sorgulayan insanlar benim için yeterli."
+    },
+    {
+      "start": 144.92,
+      "end": 148.36,
+      "text": "Onlar takip etsin onlar kalsın bu bana yeterli"
+    },
+    {
+      "start": 148.36,
+      "end": 152.62,
+      "text": "Şu andan itibaren de doğruna inandığım şeyler nelerse onları paylaşmaya devam edeceğim"
+    },
+    {
+      "start": 152.62,
+      "end": 153.76,
+      "text": "Ve şunu da söyleyeyim size"
+    },
+    {
+      "start": 153.76,
+      "end": 159.02,
+      "text": "Ben farklı bir fikir söylerken kulaktan dolma bilgilerle ezber bilgilerle size söylemiyorum"
+    },
+    {
+      "start": 159.02,
+      "end": 160.46,
+      "text": "Altını dolduruyorum"
+    },
+    {
+      "start": 160.46,
+      "end": 164.84,
+      "text": "Ben şu an bir şey söylüyorsam mutlaka bunun arkasında büyük bir okuma var bende"
+    },
+    {
+      "start": 164.84,
+      "end": 168.18,
+      "text": "Hiçbir sorgulama okuma araştırma yapmayan adam karşıma çıkıyor"
+    },
+    {
+      "start": 168.18,
+      "end": 172.92,
+      "text": "Sen alimlerden daha mı iyi bileceksin sen kafirsin diyerek beni linç etmeye çalışıyor"
+    },
+    {
+      "start": 172.92,
+      "end": 174.26,
+      "text": "Kardeşim gerçekten söylüyorum."
+    },
+    {
+      "start": 174.44,
+      "end": 175.78,
+      "text": "Takipten çık, git."
+    },
+    {
+      "start": 176.2,
+      "end": 178.24,
+      "text": "Kapalı fikirliysen gerçekten çık, git."
+    },
+    {
+      "start": 178.5,
+      "end": 178.98,
+      "text": "Bıktım ben."
+    }
+  ]
+}

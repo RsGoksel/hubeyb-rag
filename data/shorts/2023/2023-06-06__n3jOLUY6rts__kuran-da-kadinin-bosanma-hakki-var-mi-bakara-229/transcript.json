@@ -1,0 +1,61 @@
+{
+  "id": "n3jOLUY6rts",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.02,
+      "text": "Geleneksel bilgiler yüzünden İslam'da kadının boşanma hakkı olmadığı düşünülür."
+    },
+    {
+      "start": 4.28,
+      "end": 11.08,
+      "text": "Oysa ki hem Kur'an'da hem de inanıyorsanız diye söylüyorum, hadislerde kadının boşanma hakkıyla alakalı pek çok örnek vardır."
+    },
+    {
+      "start": 11.58,
+      "end": 14.3,
+      "text": "Bakara suresinin 229. ayetinde şöyle bir ifade geçer."
+    },
+    {
+      "start": 14.46,
+      "end": 18.6,
+      "text": "Eğer o ikisinin yani eşlerin Allah'ın sınırlarını koruyamayacağından korkuyorsanız,"
+    },
+    {
+      "start": 18.98,
+      "end": 26.06,
+      "text": "kadının iftida yapmasında yani almış olduğu mehrin bir kısmını geri vererek boşanmasında herhangi bir sıkıntı yoktur denilir."
+    },
+    {
+      "start": 26.06,
+      "end": 32.32,
+      "text": "Bu ayette çok bariz bir şekilde kadının almış olduğu mehri vererek boşanma hakkı olduğu ile alakalı bariz bir ifade vardır."
+    },
+    {
+      "start": 32.62,
+      "end": 35.42,
+      "text": "Hatta konuyla ilgili olan bir hadiste ise şöyle bir ifade geçer."
+    },
+    {
+      "start": 35.8,
+      "end": 38.7,
+      "text": "Bir kadın peygambere kocasından boşanmak amacıyla gelir."
+    },
+    {
+      "start": 39.08,
+      "end": 44.02,
+      "text": "Peygamberimiz kadına mehir olarak almış olduğu bahçeyi geri vermesi şartıyla boşanmasını emreder."
+    },
+    {
+      "start": 44.22,
+      "end": 52.22,
+      "text": "1400 yıl öncesinde Arapların içerisinde kadının neredeyse insan yerine konulmadığı, mirasdan pay almadığı ve hatta kadının boşanma hakkı olmadığı o dönemde bile"
+    },
+    {
+      "start": 52.22,
+      "end": 55.68,
+      "text": "İslamiyet kadına boşanma hakkı vererek çok büyük bir devrim yapmıştır."
+    }
+  ]
+}

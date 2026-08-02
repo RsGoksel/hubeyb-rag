@@ -1,0 +1,61 @@
+{
+  "id": "Kh0bQxw1vm4",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.22,
+      "end": 3.44,
+      "text": "Peygamberimiz vefatının yaklaştığı bir zamanda çevresindekilere der ki"
+    },
+    {
+      "start": 3.44,
+      "end": 7.6,
+      "text": "''Bana yazacak bir şeyler getirin de kendisinden sonra sapmayacağınız bir kitap yazayım.'' der."
+    },
+    {
+      "start": 7.82,
+      "end": 10.8,
+      "text": "Tam çevresindekiler peygamberimize kağıt kalem getirecektir ki"
+    },
+    {
+      "start": 10.8,
+      "end": 14.44,
+      "text": "o sırada içlerinde Hazreti Ömer'in de bulunduğu bir grup bu da karşı çıkar ve"
+    },
+    {
+      "start": 14.44,
+      "end": 17.7,
+      "text": "''Peygamberimiz şu an kendinde değil, kendi kendine sayıklıyor.'' diyerek"
+    },
+    {
+      "start": 17.7,
+      "end": 19.64,
+      "text": "kağıt kalem getirmesine karşı çıkarlar."
+    },
+    {
+      "start": 19.86,
+      "end": 21.34,
+      "text": "Odadakiler bir anda ikiye bölünür."
+    },
+    {
+      "start": 21.56,
+      "end": 23.46,
+      "text": "Tam o sırada Hazreti Ömer çıkar ve"
+    },
+    {
+      "start": 23.46,
+      "end": 26.48,
+      "text": "Kur'an Müslümanlığının kalbi olan o meşhur sloganı söyler."
+    },
+    {
+      "start": 26.48,
+      "end": 27.54,
+      "text": "Der ki"
+    },
+    {
+      "start": 27.54,
+      "end": 31.78,
+      "text": "Yani Kur'an bize yeter."
+    }
+  ]
+}

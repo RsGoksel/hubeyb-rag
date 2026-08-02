@@ -1,0 +1,81 @@
+{
+  "id": "hnOitT8SoMY",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.68,
+      "text": "Ben doğmadan kaderimi yazan Tanrı, ben öldükten sonra neden hesap soruyor?"
+    },
+    {
+      "start": 3.86,
+      "end": 7.98,
+      "text": "Hawking'e atfedilen bir söz, sen doğmadan önce kaderini yazan bir Tanrı yok."
+    },
+    {
+      "start": 8.2,
+      "end": 12.98,
+      "text": "Kur'an'ın tarif ettiği Allah kaderci bir Tanrı değil, tam aksine özgür irade veren bir Tanrı'dır."
+    },
+    {
+      "start": 13.12,
+      "end": 16.14,
+      "text": "Mesela insan 3. ayette der ki, insana yolu gösterdik."
+    },
+    {
+      "start": 16.28,
+      "end": 18.56,
+      "text": "İster şükreder, isterse nankör olur."
+    },
+    {
+      "start": 18.96,
+      "end": 19.82,
+      "text": "İrade sende yani."
+    },
+    {
+      "start": 20.12,
+      "end": 22.16,
+      "text": "Kef 29, hak Rabbinden geldi."
+    },
+    {
+      "start": 22.5,
+      "end": 25.32,
+      "text": "Dileyen iman etsin, dileyen nankörlük etsin."
+    },
+    {
+      "start": 25.54,
+      "end": 28.66,
+      "text": "Fusilet 46, kim iyilik yaparsa kendisi içindir."
+    },
+    {
+      "start": 28.66,
+      "end": 31.06,
+      "text": "Kim kötülük yaparsa yine kendi aleyhinedir."
+    },
+    {
+      "start": 31.38,
+      "end": 33.4,
+      "text": "Rabbin kullara asla zulmedici değildir."
+    },
+    {
+      "start": 33.52,
+      "end": 36.1,
+      "text": "Yani Kur'an'a göre doğar doğmaz kaderiniz yazıldı."
+    },
+    {
+      "start": 36.22,
+      "end": 39.22,
+      "text": "Bu kadere göre yaşar ve bu kadere göre ölürsünüz diye bir mantık yoktur."
+    },
+    {
+      "start": 39.66,
+      "end": 40.68,
+      "text": "Özgür iradeniz vardır."
+    },
+    {
+      "start": 41.1,
+      "end": 43.8,
+      "text": "Bu iradeye göre yaşar ve bu iradeye göre hesap verirsiniz."
+    }
+  ]
+}

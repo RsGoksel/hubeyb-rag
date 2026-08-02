@@ -1,0 +1,172 @@
+@import "tailwindcss";
+
+/* ---------------------------------------------------------------------------
+   Hubeyb — tasarım sistemi
+
+   Palet, kanalın kendi dünyasından: el yazması sayfası (soğuk, yeşile çalan
+   kâğıt — sıcak krem DEĞİL), mürekkep, ve tezhip altını. Altın burada süs
+   değil, İŞLEV: yalnızca "bu kaynak cevapta kullanıldı" demek için yanar.
+--------------------------------------------------------------------------- */
+
+:root {
+  --kagit: #e9ebe6;
+  --kagit-2: #dfe2db;
+  --kagit-3: #d1d6cb;
+  --murekkep: #171a18;
+  --vurgu: #2e4f44;
+  --altin: #b8842a;
+  --sessiz: #6b716c;
+  --cizgi: #c6cbc1;
+}
+
+/* Koyu tema mavi tabanlı: gece mürekkebi. Altın vurgu lacivert üzerinde,
+   yeşile göre daha okunaklı ve tezhip geleneğine daha yakın duruyor. */
+
+/* Karanlık değerler tek yerde tanımlı; hem sistem tercihi hem de kullanıcının
+   açık seçimi aynı bloğu kullanır. data-theme="light" sistem tercihini ezer. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --kagit: #111823;
+    --kagit-2: #17202d;
+    --kagit-3: #212c3c;
+    --murekkep: #e4eaf3;
+    --vurgu: #8ab6ec;
+    --altin: #dcae55;
+    --sessiz: #8794a7;
+    --cizgi: #273241;
+  }
+}
+
+:root[data-theme="dark"] {
+  --kagit: #111823;
+  --kagit-2: #17202d;
+  --kagit-3: #212c3c;
+  --murekkep: #e4eaf3;
+  --vurgu: #8ab6ec;
+  --altin: #dcae55;
+  --sessiz: #8794a7;
+  --cizgi: #273241;
+}
+
+@theme inline {
+  --color-kagit: var(--kagit);
+  --color-kagit-2: var(--kagit-2);
+  --color-kagit-3: var(--kagit-3);
+  --color-murekkep: var(--murekkep);
+  --color-vurgu: var(--vurgu);
+  --color-altin: var(--altin);
+  --color-sessiz: var(--sessiz);
+  --color-cizgi: var(--cizgi);
+
+  --font-display: var(--font-fraunces);
+  --font-sans: var(--font-instrument);
+  --font-mono: var(--font-plex-mono);
+}
+
+html {
+  color-scheme: light dark;
+}
+
+:root[data-theme="light"] {
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+/* Tema düğmesinin ikonu: hangi temada olduğumuzu CSS'ten okuyoruz, böylece
+   düğme JavaScript beklemeden doğru ikonu gösterir. Koyu temada güneş
+   (aydınlığa geç), açık temada hilal (karanlığa geç). */
+.tema-gunes {
+  display: none;
+}
+.tema-hilal {
+  display: block;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .tema-gunes {
+    display: block;
+  }
+  :root:not([data-theme="light"]) .tema-hilal {
+    display: none;
+  }
+}
+
+:root[data-theme="dark"] .tema-gunes {
+  display: block;
+}
+:root[data-theme="dark"] .tema-hilal {
+  display: none;
+}
+:root[data-theme="light"] .tema-gunes {
+  display: none;
+}
+:root[data-theme="light"] .tema-hilal {
+  display: block;
+}
+
+body {
+  background: var(--kagit);
+  color: var(--murekkep);
+  font-family: var(--font-instrument), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Fraunces'ın WONK ekseni açık: eğik terminaller ve yumuşatılmış serifler,
+   yüksek kontrastlı "editorial serif" klişesinden uzaklaşmak için. */
+.display {
+  font-family: var(--font-fraunces), Georgia, serif;
+  font-variation-settings: "SOFT" 40, "WONK" 1;
+  letter-spacing: -0.02em;
+}
+
+/* Ayet koordinatı: NİSA · 34. Kanalın kendi atıf sistemi, kendi tipografisiyle. */
+.koordinat {
+  font-family: var(--font-plex-mono), ui-monospace, monospace;
+  font-size: 0.6875rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+/* Erişilebilirlik tabanı */
+:focus-visible {
+  outline: 2px solid var(--vurgu);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Cevap metni akarken imleç — "hâlâ yazıyor" sinyali */
+@keyframes imlec {
+  0%, 45% { opacity: 1; }
+  50%, 95% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+.imlec::after {
+  content: "";
+  display: inline-block;
+  width: 0.5ch;
+  height: 1.05em;
+  margin-left: 0.12em;
+  vertical-align: -0.18em;
+  background: var(--vurgu);
+  animation: imlec 1.1s steps(1) infinite;
+}
+
+/* Korpus şeridinde bir kaynak "aydınlandığında" */
+@keyframes aydinlan {
+  from { transform: scaleY(1); opacity: 0.5; }
+  to { transform: scaleY(1.6); opacity: 1; }
+}

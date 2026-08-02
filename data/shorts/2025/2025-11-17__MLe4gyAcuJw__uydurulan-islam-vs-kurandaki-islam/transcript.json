@@ -1,0 +1,41 @@
+{
+  "id": "MLe4gyAcuJw",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.36,
+      "text": "Uydurulan İslam'da kadınlar cariyelleştirilebilir ama Kur'an'daki İslam'da cariyelin adı bile geçmez."
+    },
+    {
+      "start": 5.7,
+      "end": 7.16,
+      "text": "Gönül rızasıyla birliktelik geçer."
+    },
+    {
+      "start": 7.48,
+      "end": 13.18,
+      "text": "Uydurulan dinde küçük yaştaki kızlar rızasız bir şekilde evlendirilebilir ama Kur'an'daki İslam'da çocuklar evlendirilemez."
+    },
+    {
+      "start": 13.46,
+      "end": 15.76,
+      "text": "Ulaşmaları gereken bir olgunluk ve nikah çağı vardır."
+    },
+    {
+      "start": 16.08,
+      "end": 21.44,
+      "text": "Uydurulan dinde kadınların evlilikte söz hakkı yoktur ama Kur'an'daki İslam'da kadın kendi başına evlenebilir ve boşanabilir."
+    },
+    {
+      "start": 21.82,
+      "end": 26.6,
+      "text": "Uydurulan İslam'da kadının toplumda söz hakkı yoktur ama Kur'an'daki İslam'da kadın yönetici bile olabilir."
+    },
+    {
+      "start": 26.6,
+      "end": 30.84,
+      "text": "Tüm bunlardan sonra sizce uydurulan İslam mı yoksa Kur'an'daki İslam mı?"
+    }
+  ]
+}

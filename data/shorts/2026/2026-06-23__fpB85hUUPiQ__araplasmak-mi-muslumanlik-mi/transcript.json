@@ -1,0 +1,61 @@
+{
+  "id": "fpB85hUUPiQ",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.8,
+      "text": "Araplaşmak Müslümanlık değildir."
+    },
+    {
+      "start": 2.06,
+      "end": 5.54,
+      "text": "İsminin başına İbni Ebu bilmem ne falan eklemek dindarlık değildir."
+    },
+    {
+      "start": 5.86,
+      "end": 9.82,
+      "text": "Takke sarık cübbe takmak yani Arap özentisi olmak takva değildir."
+    },
+    {
+      "start": 10.32,
+      "end": 14.36,
+      "text": "Siz hiç Kur'an'da Araplar gibi yiyin için oturum kalkın diyen bir ayet gördünüz mü?"
+    },
+    {
+      "start": 14.74,
+      "end": 15.24,
+      "text": "Görmediniz."
+    },
+    {
+      "start": 15.6,
+      "end": 16.16,
+      "text": "Çünkü yok."
+    },
+    {
+      "start": 16.9,
+      "end": 20.1,
+      "text": "Peygamberin Araplara gelmesi de Arapların yüce olduğunu göstermez."
+    },
+    {
+      "start": 20.48,
+      "end": 22.68,
+      "text": "O dönemki Arapların problemli olduğunu gösterir."
+    },
+    {
+      "start": 22.68,
+      "end": 25.1,
+      "text": "Çünkü doktorlar hastalara gelirler."
+    },
+    {
+      "start": 25.52,
+      "end": 27.6,
+      "text": "Peygamberler de bozuk toplumlara gönderilirler."
+    },
+    {
+      "start": 27.6,
+      "end": 35.99,
+      "text": "Haliyle son peygamberin Araplara gelmesi Arapların üstünlüğünü değil o insanların peygambere ihtiyaç duyacak kadar yoldan çıktıklarını gösterir."
+    }
+  ]
+}

@@ -1,0 +1,91 @@
+{
+  "id": "ET5v3AwAk-U",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.04,
+      "text": "Kur'an'ın bugüne kadar değişip değişmediğinden nasıl emin olabiliriz?"
+    },
+    {
+      "start": 3.16,
+      "end": 6.18,
+      "text": "Bununla alakalı genellikle en eski Kur'an yazmaları örnek verilir."
+    },
+    {
+      "start": 6.3,
+      "end": 9.38,
+      "text": "Ancak ben şu an size Kur'an-ı Kerim'in en eski mushaflarından değil de"
+    },
+    {
+      "start": 9.38,
+      "end": 13.0,
+      "text": "daha çok mantıksal yollarla bu kitabın nasıl değişmemiş olduğunu ispat edeceğim."
+    },
+    {
+      "start": 13.34,
+      "end": 16.56,
+      "text": "Yaygın olarak ezberlenen bir metnin değiştirilme ihtimali yoktur."
+    },
+    {
+      "start": 16.74,
+      "end": 19.72,
+      "text": "Bildiğiniz gibi Kur'an ayetleri peyderpey olaylar üzerine geliyor."
+    },
+    {
+      "start": 20.18,
+      "end": 23.36,
+      "text": "Ayetler gelir gelmez zaten gündem oluyor, sayfalara yazılıyor."
+    },
+    {
+      "start": 23.74,
+      "end": 26.08,
+      "text": "İnsanlar bu ayetler hakkında tartışmalara giriyorlar."
+    },
+    {
+      "start": 26.44,
+      "end": 31.64,
+      "text": "Peygamberin vefatından sonra da yine hafızlar sayesinde nesilden nesile ezber yoluyla aktarılıyor."
+    },
+    {
+      "start": 31.78,
+      "end": 36.5,
+      "text": "Böyle bir ortamda birisi hiç kimsenin duymamış olduğu bir ayeti uydurup yazacak olsa"
+    },
+    {
+      "start": 36.5,
+      "end": 40.48,
+      "text": "veya birisi bir sureyi okurken bir ayetini eksilterek okusa"
+    },
+    {
+      "start": 40.48,
+      "end": 45.26,
+      "text": "bu durum herkes tarafından fark edilir ve Kur'an-ı Kerim'in birden fazla varyantı ortaya çıkar."
+    },
+    {
+      "start": 45.26,
+      "end": 49.98,
+      "text": "Bugün elinizde 100 tane Kur'an olur, birisinde helal olan bir şey yerinde haram olur."
+    },
+    {
+      "start": 50.14,
+      "end": 52.7,
+      "text": "Birisi hiç kimsenin duymamış olduğu ayetler söyler."
+    },
+    {
+      "start": 52.96,
+      "end": 54.76,
+      "text": "Buna benzer bir manzara ile karşılaşırdık."
+    },
+    {
+      "start": 54.76,
+      "end": 57.48,
+      "text": "Ancak şu an böyle bir manzarayla karşılaşmıyor oluşumuz."
+    },
+    {
+      "start": 57.64,
+      "end": 59.98,
+      "text": "Kur'an-ı Kerim'in değişmemiş olduğunu mantıksal bir ispatıdır."
+    }
+  ]
+}

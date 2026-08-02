@@ -1,0 +1,7 @@
+{
+  "model": "BAAI/bge-m3",
+  "dimension": 1024,
+  "chunk_count": 145,
+  "video_count": 133,
+  "normalized": true
+}

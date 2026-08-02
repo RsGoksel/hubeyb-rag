@@ -1,0 +1,51 @@
+{
+  "id": "tBiq6wXVQxI",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.05,
+      "end": 9.45,
+      "text": "Kur'an'da bir bilimsel hata iddiası, Bakara suresinin 29. ayetinde iddiaya göre Kur'an ilk olarak yerin yaratıldığından bahsediyormuş, ondan sonra göğün yaratıldığından bahsediyormuş."
+    },
+    {
+      "start": 9.61,
+      "end": 13.21,
+      "text": "Ve bu durum da din eleştirmenleri tarafından Kur'an'da bir bilimsel hata olarak sunuluyor."
+    },
+    {
+      "start": 13.47,
+      "end": 16.59,
+      "text": "Peki gerçekten bu ayette bilimsel bir hata mı var? Hayır, yine yok."
+    },
+    {
+      "start": 17.03,
+      "end": 21.17,
+      "text": "Bakara suresinin 29. ayetini dikkatli okuduğunuz zaman ayetin başında şöyle bir ifade geçer."
+    },
+    {
+      "start": 21.45,
+      "end": 26.23,
+      "text": "Yerde bulunanları sizin için yarattı, sonra göğe yöneldi."
+    },
+    {
+      "start": 26.23,
+      "end": 30.57,
+      "text": "Yani burada anladığımız kadarıyla Allah yeri yarattı sonra göğü yarattı dememekte."
+    },
+    {
+      "start": 30.89,
+      "end": 38.45,
+      "text": "Yer zaten var, gök zaten var, yerde bulunanlar yaratılıyor ondan sonra var olan göğe yöneliniyor."
+    },
+    {
+      "start": 38.87,
+      "end": 43.05,
+      "text": "Ve Kur'an-ı Kerim'in hiçbir ayetinde önce yer sonra gök yaratıldığı gibisinden bir ifade geçmez."
+    },
+    {
+      "start": 43.27,
+      "end": 45.45,
+      "text": "Dolayısıyla bu ayette bilimsel bir hata yoktur."
+    }
+  ]
+}

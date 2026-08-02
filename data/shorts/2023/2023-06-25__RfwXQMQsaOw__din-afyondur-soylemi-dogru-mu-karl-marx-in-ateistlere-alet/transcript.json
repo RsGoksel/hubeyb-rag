@@ -1,0 +1,76 @@
+{
+  "id": "RfwXQMQsaOw",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 3.56,
+      "text": "Marx'ın farklı bir bağlamda söylemiş olduğu din afyondur diye bir söz var."
+    },
+    {
+      "start": 3.8,
+      "end": 8.56,
+      "text": "Ateistler ise bunu çok daha farklı bir manaya taşıyarak dinin insanları uyutmak amacıyla var olduğunu,"
+    },
+    {
+      "start": 8.94,
+      "end": 16.34,
+      "text": "halkın görmüş oldukları zulme karşı sessiz kalmaları, baş kaldırmamaları açısından yöneticiler tarafından uydurulmuş bir afyon olduğunu iddia ediyorlar."
+    },
+    {
+      "start": 16.46,
+      "end": 18.18,
+      "text": "Peki din gerçekten böyle bir afyon mudur?"
+    },
+    {
+      "start": 18.34,
+      "end": 23.88,
+      "text": "Din böyle bir afyon olmanın tam aksine toplumdaki kötülüğe karşı isyan amacıyla ortaya çıkmış bir sistemdir."
+    },
+    {
+      "start": 23.88,
+      "end": 29.8,
+      "text": "Hiçbir zaman için dini öğretiler, oturun, sabredin, sorgusuz, sualsiz, efendilerinize tabi olun falan demez."
+    },
+    {
+      "start": 30.14,
+      "end": 32.92,
+      "text": "Zulme karşı her zaman için başkaldırmayı ve tepki vermeyi emreder."
+    },
+    {
+      "start": 33.18,
+      "end": 39.64,
+      "text": "Tabi özünde her ne kadar böyle olsa da özünden çıkartılarak insanları uyutmaya daha doğrusu afyon olmaya alet edilmiştir."
+    },
+    {
+      "start": 39.98,
+      "end": 43.64,
+      "text": "Tabi ki buradaki problem dinde değil dini kötüye kullanan insanlardadır."
+    },
+    {
+      "start": 43.9,
+      "end": 45.16,
+      "text": "Bıçak gibi düşünebilirsiniz bunu."
+    },
+    {
+      "start": 45.46,
+      "end": 48.8,
+      "text": "Bıçağı kötüye kullananlar var diye bıçağı yok etmeye çalışmazsınız."
+    },
+    {
+      "start": 49.16,
+      "end": 51.68,
+      "text": "Bıçağı kötüye kullanan insanları durdurmaya çalışırsınız."
+    },
+    {
+      "start": 51.68,
+      "end": 57.2,
+      "text": "Aynı şekilde din kötülüğe alet ediliyorsa dini kötüye kullanan insanları durdurmanız gerekir."
+    },
+    {
+      "start": 57.44,
+      "end": 58.94,
+      "text": "Dinin kendisini yok etmeniz gerekmez."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "id": "xmYYmCwoGVI",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 5.38,
+      "text": "Kur'an'ı biz anlayamayız, Kur'an'ı anlamak için fıkıh, siyer, hadis bilen bir alim olmak gerekir diyorlar."
+    },
+    {
+      "start": 5.6,
+      "end": 12.18,
+      "text": "Ancak Kur'an'ın ilk muhatapları hadis bilmiyordu, fıkıh bilmiyordu, siyer bilmiyordu, tefsir bilmiyordu."
+    },
+    {
+      "start": 12.4,
+      "end": 14.6,
+      "text": "Bir imamı azam veya bir imamı şafi değillerdi."
+    },
+    {
+      "start": 14.92,
+      "end": 17.88,
+      "text": "Bugünkü bir cami hocası kadar İslami ilimler bilmiyorlardı."
+    },
+    {
+      "start": 18.1,
+      "end": 19.52,
+      "text": "Ama yine de Kur'an'ı anlıyorlardı."
+    },
+    {
+      "start": 19.52,
+      "end": 24.82,
+      "text": "Kur'an onlara anne babaya iyilik edin, yoksula yetime iyi davranın, adaletli olun dediğinde hiçbirisi"
+    },
+    {
+      "start": 24.82,
+      "end": 29.48,
+      "text": "ya bize bu ayetleri bir tefsir et, biz hadisler olmadan bu ayetleri anlayamayız demiyorlardı."
+    },
+    {
+      "start": 29.82,
+      "end": 31.16,
+      "text": "Olduğu gibi Kur'an'ı anlıyorlardı."
+    },
+    {
+      "start": 31.54,
+      "end": 32.54,
+      "text": "Neden biliyor musunuz?"
+    },
+    {
+      "start": 32.72,
+      "end": 36.24,
+      "text": "Çünkü bu Kur'an alimler için değil, alemler için indirildi."
+    }
+  ]
+}

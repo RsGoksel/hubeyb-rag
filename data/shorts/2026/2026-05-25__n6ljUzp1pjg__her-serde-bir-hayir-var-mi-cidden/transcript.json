@@ -1,0 +1,91 @@
+{
+  "id": "n6ljUzp1pjg",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 1.68,
+      "text": "Her şerde bir hayır yoktur."
+    },
+    {
+      "start": 1.98,
+      "end": 5.1,
+      "text": "Bu sadece insanları susturmak için uydurulmuş bir sözdür."
+    },
+    {
+      "start": 5.3,
+      "end": 7.52,
+      "text": "Böyle bir ayet veya böyle bir hadis de yoktur."
+    },
+    {
+      "start": 7.8,
+      "end": 11.18,
+      "text": "Eğer her şerde bir hayır olsaydı her türlü kötülüğü meşru sayabilirdik."
+    },
+    {
+      "start": 11.46,
+      "end": 15.72,
+      "text": "Bir hırsız da bir katil de bu yaptığımda bir hayır vardır beni suçlamayın diyebilirdi."
+    },
+    {
+      "start": 16.04,
+      "end": 18.44,
+      "text": "Her şerde bir hayır vardır sözü Kur'an'da geçmez."
+    },
+    {
+      "start": 18.76,
+      "end": 20.8,
+      "text": "Ama bu sözü çağrıştıran bir ayet vardır."
+    },
+    {
+      "start": 21.22,
+      "end": 25.0,
+      "text": "O ayette de der ki hoşunuza gitmeyen bir şey sizin için hayırlı olabilir."
+    },
+    {
+      "start": 25.2,
+      "end": 27.54,
+      "text": "Hoşunuza giden bir şey de sizin için şer olabilir."
+    },
+    {
+      "start": 27.54,
+      "end": 30.02,
+      "text": "Bakın her şerde hayır vardır demiyor."
+    },
+    {
+      "start": 30.42,
+      "end": 33.14,
+      "text": "Şer gördüğünüz bir şey hayırlı olabilir diyor."
+    },
+    {
+      "start": 33.54,
+      "end": 38.2,
+      "text": "Özetle Kur'an bize her şerde hayır vardır, her hayırda da bir şer vardır demiyor."
+    },
+    {
+      "start": 38.56,
+      "end": 41.56,
+      "text": "Bu tarz sözleri milleti kaderci yapmak amacıyla anlatıyorlar."
+    },
+    {
+      "start": 41.9,
+      "end": 49.7,
+      "text": "Ve insanlar da bu tarz sözleri duyunca her türlü kötülüğe karşı Allah'ın takdiridir, vardır bir hayrı diyerek her türlü kötülüğe ve zulme sessiz kalıyor."
+    },
+    {
+      "start": 50.04,
+      "end": 53.28,
+      "text": "Ama unutmayalım Allah bizi kötülüğe susalım diye yaratmadı."
+    },
+    {
+      "start": 53.66,
+      "end": 56.44,
+      "text": "Kötülüğe karşı kıyam edelim, baş kaldıralım diye yarattı."
+    },
+    {
+      "start": 56.44,
+      "end": 61.58,
+      "text": "Başkalarının çizdiği kaderin kuklası olalım diye değil, kendi kaderimizi kendimiz yazalım diye yarattı."
+    }
+  ]
+}

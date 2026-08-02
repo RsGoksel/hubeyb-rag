@@ -1,0 +1,76 @@
+{
+  "id": "X46aLlUEMtM",
+  "source": "whisper:large-v3",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 4.54,
+      "text": "Tüm dinler tek tanrıdan geldiyse neden bazı dinlerde ve mitolojilerde birden fazla tanrı var?"
+    },
+    {
+      "start": 4.74,
+      "end": 12.16,
+      "text": "En baştan şunu belirtelim, bugün bildiğiniz pek çok mitoloji ve din ilk ortaya çıktığı anda yazıya geçmediği için bu mitlerin orijinallerini bilmiyoruz."
+    },
+    {
+      "start": 12.3,
+      "end": 15.6,
+      "text": "Bu ön bilgiyle birlikte gelin, şimdi çok tanrıcılığın nasıl ortaya çıktığına bakalım."
+    },
+    {
+      "start": 16.02,
+      "end": 21.06,
+      "text": "Mitolojilerde başlangıca bakacak olursanız en başta var olan ilk ve tek tanrıyı yine görürsünüz."
+    },
+    {
+      "start": 21.36,
+      "end": 26.78,
+      "text": "Mesela çok tanrıcılığıyla bilinen Yunan mitolojisinde bile başlangıçta hiçbir şey yokken kaos tanrısı vardır."
+    },
+    {
+      "start": 27.0,
+      "end": 29.24,
+      "text": "Sonradan diğer tanrılar ortaya çıkar."
+    },
+    {
+      "start": 29.24,
+      "end": 33.24,
+      "text": "Bu varlıklar yaratılmış varlıklar olup sonradan tanrı makamına çıkarılan karakterlerdir."
+    },
+    {
+      "start": 33.96,
+      "end": 38.5,
+      "text": "Bazı inançlarda da tanrının sıfatları kişiselleştirilmiş ayrı birer tanrı gibi anlatılır."
+    },
+    {
+      "start": 38.64,
+      "end": 41.64,
+      "text": "Örneğin tanrının bir merhamet sıfatı vardır, bir de azap sıfatı vardır."
+    },
+    {
+      "start": 41.9,
+      "end": 46.1,
+      "text": "Mitolojiler bu iki sıfatı ayrı birer tanrı gibi anlatıp temsili bir anlatım uygularlar."
+    },
+    {
+      "start": 46.32,
+      "end": 51.1,
+      "text": "Mitlerdeki bu tanrılar da bu şekilde aslında tek tanrının kişiselleştirilmiş ayrı birer sıfatlarıdır."
+    },
+    {
+      "start": 51.24,
+      "end": 56.16,
+      "text": "Mitlerde temsili anlatımlar çok fazla olduğu için zamanla bu sıfatlar ayrı birer tanrı gibi anlaşılmıştır."
+    },
+    {
+      "start": 56.16,
+      "end": 59.2,
+      "text": "Böylece çok tanrıcılık bir tahrif sonucu olarak ortaya çıkmıştır."
+    },
+    {
+      "start": 59.24,
+      "end": 89.22,
+      "text": "Altyazı M.K."
+    }
+  ]
+}
