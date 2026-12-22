@@ -89,3 +89,7 @@ Proje köküne konursa `ingest/transcribe.py` onu otomatik kullanır.
 | 2 · özet/konu/ayet çıkarımı | yapılmadı |
 | 3 · indeks + getirim | tamam — 145 parça |
 | 4 · web arayüzü | temel sürüm çalışıyor |
+
+## Lisans
+
+Kod MIT lisanslıdır ([LICENSE](LICENSE)). `data/` klasöründeki transkriptler ve video meta verileri [@Hubeyb](https://www.youtube.com/@Hubeyb) kanalındaki videolardan üretilmiştir; içeriğin hakları kanal sahibine aittir ve MIT lisansının kapsamında değildir.
